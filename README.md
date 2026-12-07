@@ -5,8 +5,6 @@
 
 - 💡 I have a strong interest in **data analysis, data science, and machine learning.**
 
-- 📍 I'm currently on the lookout for **a Summer 2026 Co-op opportunity.**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/peiyi-wang-210945293" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="peiyi wang" height="30" width="40" /></a>
